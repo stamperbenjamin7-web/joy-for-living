@@ -3,19 +3,6 @@
 > Taller – Unidad 2: Introducción al Front-End con React  
 > Desarrollado con **Next.js 14 · JavaScript · React 18**
 
----
-
-## 👤 Información del Estudiante
-
-| Campo | Detalle |
-|---|---|
-| **Nombre** | [Benjamin Jair Stamper Alvarez] |
-| **Programa** | [Transformacion digital de Empresas] |
-| **Asignatura** | Desarrollo de aplica Nat en Cloud |
-| **Unidad** | Unidad 2 – Introducción al Front-End con React |
-
----
-
 ## 🏢 Información de la Empresa
 
 | Campo | Detalle |
